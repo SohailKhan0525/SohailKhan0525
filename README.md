@@ -2,6 +2,10 @@
 <h1 align="center">👋 Hi, I'm Mohd Zaheer Uddin</h1>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SohailKhan0525&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
+<p align="center">
   <em>AI/ML • Python • AI Agents • Product Building</em>
 </p>
 
