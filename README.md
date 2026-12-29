@@ -21,7 +21,7 @@
   <br/>
   <a href="https://www.kaggle.com/sohailkhan05"><img src="https://img.shields.io/badge/Kaggle-sohailkhan05-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
   <a href="https://huggingface.co/SohailKhan05"><img src="https://img.shields.io/badge/Hugging%20Face-SohailKhan05-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
-  <a href="mailto:sohailkhannnn.0525@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:sohailkhannn.0525@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -187,7 +187,7 @@ A growing collection of **1,000+ free tools** for developers, students, creators
   <a href="https://huggingface.co/SohailKhan05">
     <img src="https://img.shields.io/badge/Hugging%20Face-SohailKhan05-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   </a>
-  <a href="mailto:sohailkhannnn.0525@gmail.com">
+  <a href="mailto:sohailkhannn.0525@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
